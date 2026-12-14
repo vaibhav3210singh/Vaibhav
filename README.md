@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0645-set-mismatch) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0674-longest-continuous-increasing-subsequence) |
+| [0682-baseball-game](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0724-find-pivot-index) |
 | [0977-squares-of-a-sorted-array](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0977-squares-of-a-sorted-array) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/vaibhav3210singh/Vaibhav/tree/master/1394-find-lucky-integer-in-an-array) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0258-add-digits) |
+| [0682-baseball-game](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0682-baseball-game) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/vaibhav3210singh/Vaibhav/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3498-reverse-degree-of-a-string](https://github.com/vaibhav3210singh/Vaibhav/tree/master/3498-reverse-degree-of-a-string) |
 ## Binary Search
@@ -279,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0496-next-greater-element-i](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0496-next-greater-element-i) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0581-shortest-unsorted-continuous-subarray) |
+| [0682-baseball-game](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0682-baseball-game) |
 ## Monotonic Stack
 |  |
 | ------- |
