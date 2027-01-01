@@ -162,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0067-add-binary](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0067-add-binary) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0599-minimum-index-sum-of-two-lists) |
+| [2390-removing-stars-from-a-string](https://github.com/vaibhav3210singh/Vaibhav/tree/master/2390-removing-stars-from-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/vaibhav3210singh/Vaibhav/tree/master/3498-reverse-degree-of-a-string) |
 | [3894-traffic-signal-color](https://github.com/vaibhav3210singh/Vaibhav/tree/master/3894-traffic-signal-color) |
 ## Simulation
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0258-add-digits) |
 | [0682-baseball-game](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0682-baseball-game) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/vaibhav3210singh/Vaibhav/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2390-removing-stars-from-a-string](https://github.com/vaibhav3210singh/Vaibhav/tree/master/2390-removing-stars-from-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/vaibhav3210singh/Vaibhav/tree/master/3498-reverse-degree-of-a-string) |
 | [3894-traffic-signal-color](https://github.com/vaibhav3210singh/Vaibhav/tree/master/3894-traffic-signal-color) |
 ## Binary Search
@@ -297,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0496-next-greater-element-i) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0682-baseball-game](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0682-baseball-game) |
+| [2390-removing-stars-from-a-string](https://github.com/vaibhav3210singh/Vaibhav/tree/master/2390-removing-stars-from-a-string) |
 ## Monotonic Stack
 |  |
 | ------- |
