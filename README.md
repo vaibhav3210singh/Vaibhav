@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0628-maximum-product-of-three-numbers) |
 | [0633-sum-of-square-numbers](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0633-sum-of-square-numbers) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/vaibhav3210singh/Vaibhav/tree/master/2894-divisible-and-non-divisible-sums-difference) |
+| [3894-traffic-signal-color](https://github.com/vaibhav3210singh/Vaibhav/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0067-add-binary) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [3498-reverse-degree-of-a-string](https://github.com/vaibhav3210singh/Vaibhav/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/vaibhav3210singh/Vaibhav/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -170,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0682-baseball-game) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/vaibhav3210singh/Vaibhav/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3498-reverse-degree-of-a-string](https://github.com/vaibhav3210singh/Vaibhav/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/vaibhav3210singh/Vaibhav/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
