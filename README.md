@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0682-baseball-game) |
 | [0697-degree-of-an-array](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0697-degree-of-an-array) |
 | [0704-binary-search](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0704-binary-search) |
+| [0713-subarray-product-less-than-k](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0713-subarray-product-less-than-k) |
 | [0717-1-bit-and-2-bit-characters](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0717-1-bit-and-2-bit-characters) |
 | [0724-find-pivot-index](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0724-find-pivot-index) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -191,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0633-sum-of-square-numbers](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0633-sum-of-square-numbers) |
 | [0704-binary-search](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0704-binary-search) |
+| [0713-subarray-product-less-than-k](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0713-subarray-product-less-than-k) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0786-k-th-smallest-prime-fraction) |
 ## Two Pointers
@@ -217,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0219-contains-duplicate-ii) |
 | [0594-longest-harmonious-subsequence](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0594-longest-harmonious-subsequence) |
 | [0643-maximum-average-subarray-i](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0643-maximum-average-subarray-i) |
+| [0713-subarray-product-less-than-k](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0713-subarray-product-less-than-k) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -273,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0713-subarray-product-less-than-k](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/vaibhav3210singh/Vaibhav/tree/master/0724-find-pivot-index) |
 ## String Matching
 |  |
